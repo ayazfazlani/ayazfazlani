@@ -21,6 +21,6 @@ Interactive UI/UX-focused platforms
 📫 How to reach me:
 💼 Fiverr: https://www.fiverr.com/s/wkKRBNw
 ✉️ Email: fazlani362@gmail.com
-🌍 Portfolio: mayaz.site
+🌍 Portfolio: masofts.com
 ⚡ Fun fact:
 I enjoy solving complex UI/UX problems and making web applications both functional and visually appealing!
